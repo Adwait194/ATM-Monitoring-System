@@ -1,0 +1,15 @@
+# ATM Monitoring System — Backend Dependencies
+# Python 3.12+
+
+# Web framework
+flask==3.1.2
+
+# ML stack
+scikit-learn==1.8.0
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.0
+joblib==1.5.3
+
+# Note: uvicorn and pydantic are no longer needed (FastAPI removed)
+# Run with: python main.py
